@@ -1,5 +1,335 @@
 [
   {
+    "id": "4185183",
+    "type": "festival",
+    "slug": "2026-소공인-페스타-4185183",
+    "title": "2026 소공인 페스타",
+    "address": "서울특별시 강남구 남부순환로 3104 (대치동)",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image3_1.jpg",
+    "lat": 37.495678659,
+    "lng": 127.0719120293,
+    "tel": "02-2231-3694",
+    "startDate": "20261222",
+    "endDate": "20261223",
+    "updatedAt": "20261203184636"
+  },
+  {
+    "id": "4185167",
+    "type": "festival",
+    "slug": "2026-경기도교육청미래과학교육원-해피온데이-4185167",
+    "title": "2026 경기도교육청미래과학교육원 해피온데이",
+    "address": "경기도 수원시 장안구 수일로 135 (송죽동)",
+    "areacode": "31",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image3_1.jpg",
+    "lat": 37.3087959869,
+    "lng": 127.0064085425,
+    "tel": "032-561-7243",
+    "startDate": "20261205",
+    "endDate": "20261205",
+    "updatedAt": "20261203183159"
+  },
+  {
+    "id": "4185155",
+    "type": "festival",
+    "slug": "2026-강릉-로컬-푸드-팝업스토어-4185155",
+    "title": "2026 강릉 로컬 푸드 팝업스토어",
+    "address": "강원특별자치도 강릉시 성남동 109-1",
+    "areacode": "32",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image3_1.jpg",
+    "lat": 37.7517354875,
+    "lng": 128.8966076947,
+    "tel": "033-655-3230",
+    "startDate": "20261201",
+    "endDate": "20261227",
+    "updatedAt": "20261203182013"
+  },
+  {
+    "id": "3028462",
+    "type": "festival",
+    "slug": "구미라면축제-3028462",
+    "title": "구미라면축제",
+    "address": "경상북도 구미시 역전로",
+    "areacode": "35",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4184969_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/69/4184969_image3_1.jpg",
+    "lat": 36.1309792684,
+    "lng": 128.3323188678,
+    "tel": "054-480-2651~3",
+    "startDate": "20261106",
+    "endDate": "20261108",
+    "updatedAt": "20261203161908"
+  },
+  {
+    "id": "140682",
+    "type": "festival",
+    "slug": "서천-마량진항-해넘이-해돋이-행사-140682",
+    "title": "서천 마량진항 해넘이 해돋이 행사",
+    "address": "충청남도 서천군 서면 서인로 58",
+    "areacode": "34",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image3_1.jpg",
+    "lat": 36.129747659,
+    "lng": 126.5036863958,
+    "tel": "041-952-9123",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261203140322"
+  },
+  {
+    "id": "674023",
+    "type": "festival",
+    "slug": "정미년-해맞이-행사-with-주문진-도깨비-불꽃-축제-674023",
+    "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+    "address": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
+    "areacode": "32",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
+    "lat": 37.8052239456,
+    "lng": 128.9067457491,
+    "tel": "033-640-5130",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261203110331"
+  },
+  {
+    "id": "3439947",
+    "type": "festival",
+    "slug": "강남아이즈-미디어-윈터페스타-3439947",
+    "title": "강남아이즈 미디어 윈터페스타",
+    "address": "서울특별시 강남구 테헤란로 지하538 (삼성동) 서울 강남구 삼성역(무역센터) 5번출구",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image3_1.jpg",
+    "lat": 37.5088619974,
+    "lng": 127.0630730098,
+    "tel": "02-552-1281",
+    "startDate": "20261203",
+    "endDate": "20261227",
+    "updatedAt": "20261203104155"
+  },
+  {
+    "id": "1147035",
+    "type": "festival",
+    "slug": "여주오곡나루축제-1147035",
+    "title": "여주오곡나루축제",
+    "address": "경기도 여주시 천송동 290-3",
+    "areacode": "31",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4104747_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/47/4104747_image3_1.jpg",
+    "lat": 37.29912,
+    "lng": 127.655753,
+    "tel": "031-881-9693",
+    "startDate": "20261023",
+    "endDate": "20261025",
+    "updatedAt": "20261203093112"
+  },
+  {
+    "id": "650690",
+    "type": "festival",
+    "slug": "영동곶감축제-650690",
+    "title": "영동곶감축제",
+    "address": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
+    "areacode": "33",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image3_1.JPG",
+    "lat": 36.1737921533,
+    "lng": 127.7754693922,
+    "tel": "043-745-8922",
+    "startDate": "20270122",
+    "endDate": "20270124",
+    "updatedAt": "20261202172536"
+  },
+  {
+    "id": "4143368",
+    "type": "festival",
+    "slug": "부락페스타-4143368",
+    "title": "부락페스타",
+    "address": "부산광역시 금정구 장전로12번길 55 (장전동) 부산대역 1번출구 앞 차없는거리 일원",
+    "areacode": "6",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4184243_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/43/4184243_image3_1.jpg",
+    "lat": 35.2301056519,
+    "lng": 129.0881148708,
+    "tel": "051-714-1469",
+    "startDate": "20261106",
+    "endDate": "20261108",
+    "updatedAt": "20261202163509"
+  },
+  {
+    "id": "3067459",
+    "type": "festival",
+    "slug": "대천겨울바다사랑축제-3067459",
+    "title": "대천겨울바다사랑축제",
+    "address": "충청남도 보령시 고잠2길 55 (신흑동) 보령머드테마파크, 머드광장",
+    "areacode": "34",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image3_1.jpg",
+    "lat": 36.3149930238,
+    "lng": 126.5134166434,
+    "tel": "041-930-0891",
+    "startDate": "20261224",
+    "endDate": "20261227",
+    "updatedAt": "20261202162319"
+  },
+  {
+    "id": "2702333",
+    "type": "festival",
+    "slug": "카운트다운-부산-2702333",
+    "title": "카운트다운 부산",
+    "address": "부산광역시 수영구 광안해변로 219 (광안동) 광안리해수욕장 일원",
+    "areacode": "6",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image3_1.png",
+    "lat": 35.1537727886,
+    "lng": 129.1185199367,
+    "tel": "051-987-1924",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261202151829"
+  },
+  {
+    "id": "3302537",
+    "type": "festival",
+    "slug": "상주곶감축제-3302537",
+    "title": "상주곶감축제",
+    "address": "경상북도 상주시 삼백로 323 (복룡동) 태평성대 경상감영공원",
+    "areacode": "35",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4184161_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/61/4184161_image3_1.jpg",
+    "lat": 36.4214275527,
+    "lng": 128.1794306032,
+    "tel": "054-537-7529",
+    "startDate": "20270122",
+    "endDate": "20270124",
+    "updatedAt": "20261202145954"
+  },
+  {
+    "id": "2828431",
+    "type": "festival",
+    "slug": "한강페스티벌-2828431",
+    "title": "한강페스티벌",
+    "address": "서울시 영등포구 여의도동 8 여의도한강공원",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image3_1.jpg",
+    "lat": 37.5263474738,
+    "lng": 126.9335954317,
+    "tel": "02-120",
+    "startDate": "20261219",
+    "endDate": "20261227",
+    "updatedAt": "20261202144339"
+  },
+  {
+    "id": "2915307",
+    "type": "festival",
+    "slug": "유성온천-크리스마스축제-2915307",
+    "title": "유성온천 크리스마스축제",
+    "address": "대전광역시 유성구 어은로 27 (봉명동) 유림공원",
+    "areacode": "3",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image3_1.jpg",
+    "lat": 36.3606844978,
+    "lng": 127.3576881513,
+    "tel": "042-611-6134",
+    "startDate": "20261204",
+    "endDate": "20261206",
+    "updatedAt": "20261202142653"
+  },
+  {
     "id": "4088149",
     "type": "festival",
     "slug": "발코니-뮤직쇼-앤-스트릿-페스타-4088149",
@@ -242,28 +572,6 @@
     "updatedAt": "20261127175527"
   },
   {
-    "id": "3545306",
-    "type": "festival",
-    "slug": "포천펫스타-3545306",
-    "title": "포천펫스타",
-    "address": "경기도 포천시 신북면 아트밸리로 234 포천 아트밸리",
-    "areacode": "31",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image3_1.jpg",
-    "lat": 37.9234466507,
-    "lng": 127.236500949,
-    "tel": "0502-1949-0514",
-    "startDate": "20261129",
-    "endDate": "20261129",
-    "updatedAt": "20261127153912"
-  },
-  {
     "id": "4179229",
     "type": "festival",
     "slug": "거제-k-푸드로드-92데이-4179229",
@@ -306,28 +614,6 @@
     "startDate": "20261120",
     "endDate": "20261122",
     "updatedAt": "20261127133443"
-  },
-  {
-    "id": "3028462",
-    "type": "festival",
-    "slug": "구미라면축제-3028462",
-    "title": "구미라면축제",
-    "address": "경상북도 구미시 역전로",
-    "areacode": "35",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image3_1.jpg",
-    "lat": 36.1309792684,
-    "lng": 128.3323188678,
-    "tel": "054-480-2651~3",
-    "startDate": "20261106",
-    "endDate": "20261108",
-    "updatedAt": "20261127102927"
   },
   {
     "id": "4178087",
@@ -416,28 +702,6 @@
     "startDate": "20261224",
     "endDate": "20270103",
     "updatedAt": "20261126105335"
-  },
-  {
-    "id": "674023",
-    "type": "festival",
-    "slug": "정미년-해맞이-행사-with-주문진-도깨비-불꽃-축제-674023",
-    "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-    "address": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
-    "areacode": "32",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
-    "lat": 37.8052239456,
-    "lng": 128.9067457491,
-    "tel": "033-640-5130",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "updatedAt": "20261125144646"
   },
   {
     "id": "604097",
@@ -1252,28 +1516,6 @@
     "startDate": "20260123",
     "endDate": "20260126",
     "updatedAt": "20261113104725"
-  },
-  {
-    "id": "650690",
-    "type": "festival",
-    "slug": "영동곶감축제-650690",
-    "title": "영동곶감축제",
-    "address": "충청북도 영동군 영동읍 계산리 867-1 영동천 하상주차장",
-    "areacode": "33",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/44/4039544_image2_1.JPG",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/44/4039544_image3_1.JPG",
-    "lat": 36.174985,
-    "lng": 127.774433,
-    "tel": "043-745-8922",
-    "startDate": "20260130",
-    "endDate": "20260201",
-    "updatedAt": "20261113104601"
   },
   {
     "id": "2541370",
@@ -2311,28 +2553,6 @@
     "updatedAt": "20261104092934"
   },
   {
-    "id": "4143368",
-    "type": "festival",
-    "slug": "부락페스타-4143368",
-    "title": "부락페스타",
-    "address": "부산광역시 금정구 장전로12번길 55 (장전동) 부산대역 1번출구 앞 차없는거리 일원",
-    "areacode": "6",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4143369_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/69/4143369_image3_1.jpg",
-    "lat": 35.2301056519,
-    "lng": 129.0881148708,
-    "tel": "051-714-1469",
-    "startDate": "20261106",
-    "endDate": "20261108",
-    "updatedAt": "20261103160145"
-  },
-  {
     "id": "506935",
     "type": "festival",
     "slug": "천안흥타령춤축제-506935",
@@ -2859,28 +3079,6 @@
     "startDate": "20261010",
     "endDate": "20261108",
     "updatedAt": "20261027153811"
-  },
-  {
-    "id": "1147035",
-    "type": "festival",
-    "slug": "여주오곡나루축제-1147035",
-    "title": "여주오곡나루축제",
-    "address": "경기도 여주시 천송동 290-3",
-    "areacode": "31",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4104747_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/47/4104747_image3_1.jpg",
-    "lat": 37.29912,
-    "lng": 127.655753,
-    "tel": "031-881-9693",
-    "startDate": "20261023",
-    "endDate": "20261025",
-    "updatedAt": "20261027094644"
   },
   {
     "id": "3470738",
@@ -5389,28 +5587,6 @@
     "startDate": "20261009",
     "endDate": "20261011",
     "updatedAt": "20261006163828"
-  },
-  {
-    "id": "2828431",
-    "type": "festival",
-    "slug": "한강페스티벌-2828431",
-    "title": "한강페스티벌",
-    "address": "서울특별시 강남구 압구정동 386 잠원한강공원",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4116961_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/61/4116961_image3_1.jpg",
-    "lat": 37.528369455,
-    "lng": 127.0204857953,
-    "tel": "02-120",
-    "startDate": "20261017",
-    "endDate": "20261025",
-    "updatedAt": "20261006161906"
   },
   {
     "id": "952988",
@@ -17161,94 +17337,6 @@
     "updatedAt": "20251226095533"
   },
   {
-    "id": "2702333",
-    "type": "festival",
-    "slug": "카운트다운-부산-2702333",
-    "title": "카운트다운 부산",
-    "address": "부산광역시 수영구 광안해변로 219 (광안동) 광안리 해수욕장",
-    "areacode": "6",
-    "category": {
-      "cat1": "A02",
-      "cat2": "A0207",
-      "cat3": "A02070200"
-    },
-    "theme": "",
-    "image": "http://tong.visitkorea.or.kr/cms/resource/64/3579164_image2_1.png",
-    "imageThumb": "http://tong.visitkorea.or.kr/cms/resource/64/3579164_image3_1.png",
-    "lat": 35.1538130576,
-    "lng": 129.1185477876,
-    "tel": "051-850-9000",
-    "startDate": "20251231",
-    "endDate": "20260101",
-    "updatedAt": "20251222174448"
-  },
-  {
-    "id": "3067459",
-    "type": "festival",
-    "slug": "대천겨울바다사랑축제-3067459",
-    "title": "대천겨울바다사랑축제",
-    "address": "충청남도 보령시 고잠2길 55 (신흑동) 보령머드테마파크, 머드광장",
-    "areacode": "34",
-    "category": {
-      "cat1": "A02",
-      "cat2": "A0207",
-      "cat3": "A02070200"
-    },
-    "theme": "",
-    "image": "http://tong.visitkorea.or.kr/cms/resource/44/3583844_image2_1.jpg",
-    "imageThumb": "http://tong.visitkorea.or.kr/cms/resource/44/3583844_image3_1.jpg",
-    "lat": 36.3150378323,
-    "lng": 126.5134277011,
-    "tel": "041-930-0891",
-    "startDate": "20251224",
-    "endDate": "20251228",
-    "updatedAt": "20251215140406"
-  },
-  {
-    "id": "3073454",
-    "type": "festival",
-    "slug": "서울라이트-광화문-3073454",
-    "title": "서울라이트 광화문",
-    "address": "서울특별시 종로구 세종로 1-68 5호선 광화문역 광화문광장 일대",
-    "areacode": "1",
-    "category": {
-      "cat1": "A02",
-      "cat2": "A0207",
-      "cat3": "A02070200"
-    },
-    "theme": "",
-    "image": "http://tong.visitkorea.or.kr/cms/resource/04/3581704_image2_1.jpg",
-    "imageThumb": "http://tong.visitkorea.or.kr/cms/resource/04/3581704_image3_1.jpg",
-    "lat": 37.5716786179,
-    "lng": 126.9767821434,
-    "tel": "02-2133-1936",
-    "startDate": "20251212",
-    "endDate": "20260104",
-    "updatedAt": "20251211180028"
-  },
-  {
-    "id": "3439947",
-    "type": "festival",
-    "slug": "강남-미디어-윈터페스타-3439947",
-    "title": "강남 미디어 윈터페스타",
-    "address": "서울특별시 강남구 영동대로 511 (삼성동)",
-    "areacode": "1",
-    "category": {
-      "cat1": "A02",
-      "cat2": "A0207",
-      "cat3": "A02070200"
-    },
-    "theme": "",
-    "image": "http://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
-    "imageThumb": "http://tong.visitkorea.or.kr/cms/resource/54/3579654_image3_1.jpg",
-    "lat": 37.5103955843,
-    "lng": 127.0610512042,
-    "tel": "02-6000-0114",
-    "startDate": "20251219",
-    "endDate": "20260103",
-    "updatedAt": "20251208174342"
-  },
-  {
     "id": "3345610",
     "type": "festival",
     "slug": "부산국제아동도서전-3345610",
@@ -17271,6 +17359,52 @@
     "updatedAt": "20251205151905"
   },
   {
+    "id": "3545306",
+    "type": "festival",
+    "slug": "포천펫스타-3545306",
+    "title": "포천펫스타",
+    "address": "경기도 포천시 신북면 아트밸리로 234 포천 아트밸리",
+    "areacode": "31",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image3_1.jpg",
+    "lat": 37.9234466507,
+    "lng": 127.236500949,
+    "tel": "0502-1949-0514",
+    "startDate": "20261129",
+    "endDate": "20261129",
+    "updatedAt": "20261127153912",
+    "ended": true
+  },
+  {
+    "id": "3073454",
+    "type": "festival",
+    "slug": "서울라이트-광화문-3073454",
+    "title": "서울라이트 광화문",
+    "address": "서울특별시 종로구 세종로 1-68 5호선 광화문역 광화문광장 일대",
+    "areacode": "1",
+    "category": {
+      "cat1": "A02",
+      "cat2": "A0207",
+      "cat3": "A02070200"
+    },
+    "theme": "",
+    "image": "http://tong.visitkorea.or.kr/cms/resource/04/3581704_image2_1.jpg",
+    "imageThumb": "http://tong.visitkorea.or.kr/cms/resource/04/3581704_image3_1.jpg",
+    "lat": 37.5716786179,
+    "lng": 126.9767821434,
+    "tel": "02-2133-1936",
+    "startDate": "20251212",
+    "endDate": "20260104",
+    "updatedAt": "20251211180028",
+    "ended": true
+  },
+  {
     "id": "3069470",
     "type": "festival",
     "slug": "2025-로맨틱-한강-크리스마스-마켓-3069470",
@@ -17290,29 +17424,7 @@
     "tel": "070-5149-5313",
     "startDate": "20251219",
     "endDate": "20251225",
-    "updatedAt": "20251204180141"
-  },
-  {
-    "id": "2915307",
-    "type": "festival",
-    "slug": "2025-유성온천-크리스마스-축제-2915307",
-    "title": "2025 유성온천 크리스마스 축제",
-    "address": "대전광역시 유성구 어은로 27 (봉명동)",
-    "areacode": "3",
-    "category": {
-      "cat1": "A02",
-      "cat2": "A0208",
-      "cat3": "A02081300"
-    },
-    "theme": "",
-    "image": "http://tong.visitkorea.or.kr/cms/resource/43/3574143_image2_1.jpg",
-    "imageThumb": "http://tong.visitkorea.or.kr/cms/resource/43/3574143_image3_1.jpg",
-    "lat": 36.3607306283,
-    "lng": 127.3577063021,
-    "tel": "042-611-2080",
-    "startDate": "20251205",
-    "endDate": "20251207",
-    "updatedAt": "20251126095212",
+    "updatedAt": "20251204180141",
     "ended": true
   },
   {
