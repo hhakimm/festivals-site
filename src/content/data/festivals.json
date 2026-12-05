@@ -1,5 +1,137 @@
 [
   {
+    "id": "4123034",
+    "type": "festival",
+    "slug": "동대문구-청소년-페스티벌-4123034",
+    "title": "동대문구 청소년 페스티벌",
+    "address": "서울특별시 동대문구 한천로43길 22 (전농동) 배봉산근린공원 열린광장",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/42/4123042_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/42/4123042_image3_1.jpg",
+    "lat": 37.5805935238,
+    "lng": 127.0669780179,
+    "tel": "02-2127-4231",
+    "startDate": "20261017",
+    "endDate": "20261017",
+    "updatedAt": "20261204163524"
+  },
+  {
+    "id": "3439947",
+    "type": "festival",
+    "slug": "강남아이즈-미디어-윈터페스타-3439947",
+    "title": "강남아이즈 미디어 윈터페스타",
+    "address": "서울특별시 강남구 테헤란로 지하538 (삼성동) 서울 강남구 삼성역(무역센터) 5번출구",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image3_1.jpg",
+    "lat": 37.5088619974,
+    "lng": 127.0630730098,
+    "tel": "02-552-1281",
+    "startDate": "20261203",
+    "endDate": "20261227",
+    "updatedAt": "20261204141628"
+  },
+  {
+    "id": "2640874",
+    "type": "festival",
+    "slug": "서울라이트-ddp-겨울-2640874",
+    "title": "서울라이트 DDP 겨울",
+    "address": "서울특별시 중구 을지로 281 (을지로7가) 동대문디자인플라자",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image3_1.png",
+    "lat": 37.5680445877,
+    "lng": 127.0108903555,
+    "tel": "02-2153-0000",
+    "startDate": "20261217",
+    "endDate": "20261231",
+    "updatedAt": "20261204141042"
+  },
+  {
+    "id": "2802077",
+    "type": "festival",
+    "slug": "2026-과학영재교육-페스티벌-2802077",
+    "title": "2026 과학영재교육 페스티벌",
+    "address": "서울특별시 강남구 테헤란로7길 22 (역삼동)",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image3_1.jpg",
+    "lat": 37.5007217702,
+    "lng": 127.030740311,
+    "tel": "02-559-3887",
+    "startDate": "20261223",
+    "endDate": "20261223",
+    "updatedAt": "20261204113757"
+  },
+  {
+    "id": "507599",
+    "type": "festival",
+    "slug": "얼음나라화천-산천어축제-507599",
+    "title": "얼음나라화천 산천어축제",
+    "address": "강원특별자치도 화천군 화천읍 산천어길 79 메인 축제장 - 화천천",
+    "areacode": "32",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image3_1.jpg",
+    "lat": 38.1087286117,
+    "lng": 127.7115939273,
+    "tel": "1688-3005",
+    "startDate": "20270109",
+    "endDate": "20270131",
+    "updatedAt": "20261204112534"
+  },
+  {
+    "id": "650690",
+    "type": "festival",
+    "slug": "영동곶감축제-650690",
+    "title": "영동곶감축제",
+    "address": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
+    "areacode": "33",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image3_1.JPG",
+    "lat": 36.1737921533,
+    "lng": 127.7754693922,
+    "tel": "043-745-8922",
+    "startDate": "20270122",
+    "endDate": "20270124",
+    "updatedAt": "20261204093809"
+  },
+  {
     "id": "4185183",
     "type": "festival",
     "slug": "2026-소공인-페스타-4185183",
@@ -132,28 +264,6 @@
     "updatedAt": "20261203110331"
   },
   {
-    "id": "3439947",
-    "type": "festival",
-    "slug": "강남아이즈-미디어-윈터페스타-3439947",
-    "title": "강남아이즈 미디어 윈터페스타",
-    "address": "서울특별시 강남구 테헤란로 지하538 (삼성동) 서울 강남구 삼성역(무역센터) 5번출구",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image3_1.jpg",
-    "lat": 37.5088619974,
-    "lng": 127.0630730098,
-    "tel": "02-552-1281",
-    "startDate": "20261203",
-    "endDate": "20261227",
-    "updatedAt": "20261203104155"
-  },
-  {
     "id": "1147035",
     "type": "festival",
     "slug": "여주오곡나루축제-1147035",
@@ -174,28 +284,6 @@
     "startDate": "20261023",
     "endDate": "20261025",
     "updatedAt": "20261203093112"
-  },
-  {
-    "id": "650690",
-    "type": "festival",
-    "slug": "영동곶감축제-650690",
-    "title": "영동곶감축제",
-    "address": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
-    "areacode": "33",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image3_1.JPG",
-    "lat": 36.1737921533,
-    "lng": 127.7754693922,
-    "tel": "043-745-8922",
-    "startDate": "20270122",
-    "endDate": "20270124",
-    "updatedAt": "20261202172536"
   },
   {
     "id": "4143368",
@@ -658,28 +746,6 @@
     "startDate": "20261207",
     "endDate": "20261208",
     "updatedAt": "20261126170204"
-  },
-  {
-    "id": "2802077",
-    "type": "festival",
-    "slug": "2026-과학영재교육-페스티벌-2802077",
-    "title": "2026 과학영재교육 페스티벌",
-    "address": "서울특별시 강남구 테헤란로7길 22 (역삼동)",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image3_1.jpg",
-    "lat": 37.5007217702,
-    "lng": 127.030740311,
-    "tel": "02-559-3887",
-    "startDate": "20261223",
-    "endDate": "20261223",
-    "updatedAt": "20261126132127"
   },
   {
     "id": "2641128",
@@ -4577,28 +4643,6 @@
     "updatedAt": "20261014163104"
   },
   {
-    "id": "2640874",
-    "type": "festival",
-    "slug": "서울라이트-ddp-가을-2640874",
-    "title": "서울라이트 DDP 가을",
-    "address": "서울특별시 중구 을지로 281 (을지로7가)",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/71/4124771_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/71/4124771_image3_1.jpg",
-    "lat": 37.5660539726,
-    "lng": 127.0095547691,
-    "tel": "02-2153-0000",
-    "startDate": "20260903",
-    "endDate": "20260913",
-    "updatedAt": "20261014161346"
-  },
-  {
     "id": "2846034",
     "type": "festival",
     "slug": "안양청년축제-2846034",
@@ -4751,28 +4795,6 @@
     "startDate": "20261016",
     "endDate": "20261017",
     "updatedAt": "20261013174355"
-  },
-  {
-    "id": "4123034",
-    "type": "festival",
-    "slug": "동대문구-청소년-페스티벌-4123034",
-    "title": "동대문구 청소년 페스티벌",
-    "address": "서울특별시 동대문구 한천로43길 22 (전농동) 배봉산근린공원 열린광장",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/42/4123042_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/42/4123042_image3_1.jpg",
-    "lat": 37.5805935238,
-    "lng": 127.0669780179,
-    "tel": "02-2127-4231",
-    "startDate": "20261017",
-    "endDate": "20261017",
-    "updatedAt": "20261013172928"
   },
   {
     "id": "506465",
@@ -12783,28 +12805,6 @@
     "updatedAt": "20260619104452"
   },
   {
-    "id": "507599",
-    "type": "festival",
-    "slug": "얼음나라화천-산천어축제-507599",
-    "title": "얼음나라화천 산천어축제",
-    "address": "강원특별자치도 화천군 화천읍 산천어길 137",
-    "areacode": "32",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image3_1.jpg",
-    "lat": 38.1126243028,
-    "lng": 127.7098811689,
-    "tel": "1688-3005",
-    "startDate": "20270109",
-    "endDate": "20270131",
-    "updatedAt": "20260618130324"
-  },
-  {
     "id": "3104107",
     "type": "festival",
     "slug": "태화강마두희축제-3104107",
@@ -17356,7 +17356,8 @@
     "tel": "02-733-8402",
     "startDate": "20251211",
     "endDate": "20251214",
-    "updatedAt": "20251205151905"
+    "updatedAt": "20251205151905",
+    "ended": true
   },
   {
     "id": "3545306",
