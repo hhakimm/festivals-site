@@ -1,5 +1,27 @@
 [
   {
+    "id": "3494070",
+    "type": "festival",
+    "slug": "2026-진주-정원박람회-3494070",
+    "title": "2026 진주 정원박람회",
+    "address": "경상남도 진주시 진성면 달음산로 313 1583-40",
+    "areacode": "36",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/33/4071433_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/33/4071433_image3_1.jpg",
+    "lat": 35.1998941088,
+    "lng": 128.1941147222,
+    "tel": "055-749-5355",
+    "startDate": "20260618",
+    "endDate": "20260621",
+    "updatedAt": "20261209091417"
+  },
+  {
     "id": "3315407",
     "type": "festival",
     "slug": "2026-제5차-제물포웨이브마켓-3315407",
@@ -13265,28 +13287,6 @@
     "startDate": "20260418",
     "endDate": "20260510",
     "updatedAt": "20260608175155"
-  },
-  {
-    "id": "3494070",
-    "type": "festival",
-    "slug": "2026-진주-정원박람회-3494070",
-    "title": "2026 진주 정원박람회",
-    "address": "경상남도 진주시 진성면 달음산로 313 1583-40",
-    "areacode": "36",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/33/4071433_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/33/4071433_image3_1.jpg",
-    "lat": 35.1998941088,
-    "lng": 128.1941147222,
-    "tel": "055-749-5355",
-    "startDate": "20260618",
-    "endDate": "20260621",
-    "updatedAt": "20260605174059"
   },
   {
     "id": "3501428",
