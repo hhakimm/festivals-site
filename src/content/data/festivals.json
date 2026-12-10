@@ -1,5 +1,27 @@
 [
   {
+    "id": "1139979",
+    "type": "festival",
+    "slug": "논산양촌곶감축제-1139979",
+    "title": "논산양촌곶감축제",
+    "address": "충청남도 논산시 양촌면 양촌리 454 양촌면 양촌리 체육공원",
+    "areacode": "34",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image3_1.JPG",
+    "lat": 36.1292554317,
+    "lng": 127.2473630035,
+    "tel": "041-730-2982, 2952, 2928",
+    "startDate": "20261211",
+    "endDate": "20261213",
+    "updatedAt": "20261210090633"
+  },
+  {
     "id": "3494070",
     "type": "festival",
     "slug": "2026-진주-정원박람회-3494070",
@@ -17335,29 +17357,6 @@
     "startDate": "20261211",
     "endDate": "20261212",
     "updatedAt": "20261201091410",
-    "ended": true
-  },
-  {
-    "id": "1139979",
-    "type": "festival",
-    "slug": "논산양촌곶감축제-1139979",
-    "title": "논산양촌곶감축제",
-    "address": "충청남도 논산시 양촌면 양촌리 454 양촌면 양촌리 체육공원",
-    "areacode": "34",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image3_1.JPG",
-    "lat": 36.1292554317,
-    "lng": 127.2473630035,
-    "tel": "041-730-2982, 2952, 2928",
-    "startDate": "20261211",
-    "endDate": "20261213",
-    "updatedAt": "20261127175527",
     "ended": true
   },
   {
