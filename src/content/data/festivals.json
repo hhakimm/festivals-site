@@ -1,5 +1,379 @@
 [
   {
+    "id": "2545174",
+    "type": "festival",
+    "slug": "2026젊은안무자창작공연-2545174",
+    "title": "2026젊은안무자창작공연",
+    "address": "서울특별시 종로구 대학로10길 17 동숭동복합건물",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/12/4039712_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/12/4039712_image2_1.jpg",
+    "lat": 37.582095473,
+    "lng": 127.0031797047,
+    "tel": "02-744-8066",
+    "startDate": "20260503",
+    "endDate": "20260510",
+    "updatedAt": "20261210140931"
+  },
+  {
+    "id": "4087092",
+    "type": "festival",
+    "slug": "2026-ghost경기-한류-ost-페스티벌-4087092",
+    "title": "2026 GHOST(경기 한류 OST) 페스티벌",
+    "address": "경기도 파주시 문산읍 임진각로 148-40",
+    "areacode": "31",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/98/4087098_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/98/4087098_image3_1.jpg",
+    "lat": 37.8920434573,
+    "lng": 126.7447928585,
+    "tel": "070-7733-0390",
+    "startDate": "20261009",
+    "endDate": "20261011",
+    "updatedAt": "20261210140538"
+  },
+  {
+    "id": "2704473",
+    "type": "festival",
+    "slug": "k-일러스트레이션페어-부산-2026-2704473",
+    "title": "K-일러스트레이션페어 부산 2026",
+    "address": "부산광역시 해운대구 APEC로 30 (우동) (우동)",
+    "areacode": "6",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/50/4059050_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/50/4059050_image3_1.jpg",
+    "lat": 35.1657825587,
+    "lng": 129.1350266435,
+    "tel": "02-761-2512",
+    "startDate": "20260724",
+    "endDate": "20260726",
+    "updatedAt": "20261210140412"
+  },
+  {
+    "id": "3113790",
+    "type": "festival",
+    "slug": "함안군민의-날-3113790",
+    "title": "함안군민의 날",
+    "address": "경상남도 함안군 가야읍 함안대로 619-1 함안 함주공원 일원",
+    "areacode": "36",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/76/4055176_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/76/4055176_image3_1.jpg",
+    "lat": 35.2830049841,
+    "lng": 128.4013795239,
+    "tel": "055-585-9400",
+    "startDate": "20260501",
+    "endDate": "20260503",
+    "updatedAt": "20261210135313"
+  },
+  {
+    "id": "3383748",
+    "type": "festival",
+    "slug": "제4회-다대포-선셋-영화-축제-3383748",
+    "title": "제4회 다대포 선셋 영화 축제",
+    "address": "부산광역시 사하구 몰운대1길 14 (다대동)",
+    "areacode": "6",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/21/4089821_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/21/4089821_image3_1.jpg",
+    "lat": 35.0463798103,
+    "lng": 128.9680077464,
+    "tel": "051-461-4297",
+    "startDate": "20260814",
+    "endDate": "20260816",
+    "updatedAt": "20261210134848"
+  },
+  {
+    "id": "4114185",
+    "type": "festival",
+    "slug": "2026-광주미식주간-4114185",
+    "title": "2026 광주미식주간",
+    "address": "전남광주통합특별시 동구 문화전당로 38 (광산동)",
+    "areacode": "38",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4114190_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/90/4114190_image3_1.jpg",
+    "lat": 35.1470573042,
+    "lng": 126.920031435,
+    "tel": "062-611-3642",
+    "startDate": "20261002",
+    "endDate": "20261011",
+    "updatedAt": "20261210134739"
+  },
+  {
+    "id": "3512510",
+    "type": "festival",
+    "slug": "경기도-문화사계-봄-경기-상상해-봄-페스타-3512510",
+    "title": "경기도 문화사계 \"봄\" 경기 상상해 봄 페스타",
+    "address": "경기도 수원시 권선구 서둔로 166 (서둔동)",
+    "areacode": "31",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4039669_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/69/4039669_image3_1.jpg",
+    "lat": 37.2667762712,
+    "lng": 126.9850182186,
+    "tel": "031-956-8318",
+    "startDate": "20260328",
+    "endDate": "20260329",
+    "updatedAt": "20261210134456"
+  },
+  {
+    "id": "4039258",
+    "type": "festival",
+    "slug": "제20회-한국후계농업경영인-전국대회-4039258",
+    "title": "제20회 한국후계농업경영인 전국대회",
+    "address": "제주특별자치도 제주시 애월읍 봉성리 산59-8 새별오름",
+    "areacode": "39",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/57/4039257_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/57/4039257_image3_1.jpg",
+    "lat": 33.366391,
+    "lng": 126.356655,
+    "tel": "070-4814-0634",
+    "startDate": "20260331",
+    "endDate": "20260402",
+    "updatedAt": "20261210134230"
+  },
+  {
+    "id": "4096371",
+    "type": "festival",
+    "slug": "트레저헌터-in-진안-4096371",
+    "title": "트레저헌터 in 진안",
+    "address": "전북특별자치도 진안군 진안읍 외사양길 16-19",
+    "areacode": "37",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/08/4096408_image2_1.jpeg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/08/4096408_image3_1.jpeg",
+    "lat": 35.7769952225,
+    "lng": 127.4158812719,
+    "tel": "031-8035-3141",
+    "startDate": "20260829",
+    "endDate": "20260919",
+    "updatedAt": "20261210133758"
+  },
+  {
+    "id": "2767541",
+    "type": "festival",
+    "slug": "2026-대한민국과학축제-with-전북과학축전-2767541",
+    "title": "2026 대한민국과학축제 with 전북과학축전",
+    "address": "전북특별자치도 전주시 완산구 천잠로 303 (효자동2가)",
+    "areacode": "37",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/85/4109985_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/85/4109985_image3_1.jpg",
+    "lat": 35.8138700089,
+    "lng": 127.0942235746,
+    "tel": "063-260-9332",
+    "startDate": "20261016",
+    "endDate": "20261018",
+    "updatedAt": "20261210133559"
+  },
+  {
+    "id": "2523149",
+    "type": "festival",
+    "slug": "k-핸드메이드페어-부산-2026-2523149",
+    "title": "K-핸드메이드페어 부산 2026",
+    "address": "부산광역시 해운대구 APEC로 30 (우동)",
+    "areacode": "6",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4059066_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/66/4059066_image3_1.jpg",
+    "lat": 35.1657659392,
+    "lng": 129.1349479347,
+    "tel": "02-761-2512",
+    "startDate": "20260724",
+    "endDate": "20260726",
+    "updatedAt": "20261210133438"
+  },
+  {
+    "id": "3495394",
+    "type": "festival",
+    "slug": "독립출판-북페어-전주책쾌-3495394",
+    "title": "독립출판 북페어 전주책쾌",
+    "address": "전북특별자치도 전주시 완산구 전주천동로 118 (전동) 2층",
+    "areacode": "37",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/55/4076355_image2_1.png",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/55/4076355_image3_1.png",
+    "lat": 35.8117335108,
+    "lng": 127.148172882,
+    "tel": "063-230-1859",
+    "startDate": "20260717",
+    "endDate": "20260718",
+    "updatedAt": "20261210130850"
+  },
+  {
+    "id": "674004",
+    "type": "festival",
+    "slug": "광진구-아차산-새해맞이-축제-674004",
+    "title": "광진구 아차산 새해맞이 축제",
+    "address": "서울특별시 광진구 워커힐로 127 (광장동) 아차산 어울림 광장",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image3_1.jpg",
+    "lat": 37.5518970832,
+    "lng": 127.1012457289,
+    "tel": "02-450-7596",
+    "startDate": "20270101",
+    "endDate": "20270101",
+    "updatedAt": "20261210110140"
+  },
+  {
+    "id": "4054465",
+    "type": "festival",
+    "slug": "노들-미리봄-페스티벌-4054465",
+    "title": "노들 미리봄 페스티벌",
+    "address": "서울특별시 용산구 양녕로 445 (이촌동) 양녕로 445,446 노들섬 잔디마당",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/64/4054464_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/64/4054464_image3_1.jpg",
+    "lat": 37.5176638307,
+    "lng": 126.9580364655,
+    "tel": "02-550-2518",
+    "startDate": "20260403",
+    "endDate": "20260403",
+    "updatedAt": "20261210101734"
+  },
+  {
+    "id": "4065251",
+    "type": "festival",
+    "slug": "청주시-반려동물-문화행사-학교종이-댕댕댕-4065251",
+    "title": "청주시 반려동물 문화행사 〈학교종이 댕댕댕〉",
+    "address": "충청북도 청주시 청원구 내수읍 덕암길 10",
+    "areacode": "33",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/91/4065291_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/91/4065291_image3_1.jpg",
+    "lat": 36.703500372,
+    "lng": 127.553357529,
+    "tel": "033-813-0333",
+    "startDate": "20260530",
+    "endDate": "20260530",
+    "updatedAt": "20261210100127"
+  },
+  {
+    "id": "3352431",
+    "type": "festival",
+    "slug": "제8회-대전특수영상영화제-3352431",
+    "title": "제8회 대전특수영상영화제",
+    "address": "대전광역시 서구 둔산대로 135 (만년동)",
+    "areacode": "3",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4097369_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/69/4097369_image3_1.jpg",
+    "lat": 36.3666138,
+    "lng": 127.3837588314,
+    "tel": "042-259-8063",
+    "startDate": "20260917",
+    "endDate": "20260919",
+    "updatedAt": "20261210095751"
+  },
+  {
+    "id": "674023",
+    "type": "festival",
+    "slug": "정미년-해맞이-행사-with-주문진-도깨비-불꽃-축제-674023",
+    "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+    "address": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
+    "areacode": "32",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
+    "lat": 37.8052239456,
+    "lng": 128.9067457491,
+    "tel": "033-640-5130",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261210093052"
+  },
+  {
     "id": "1139979",
     "type": "festival",
     "slug": "논산양촌곶감축제-1139979",
@@ -460,28 +834,6 @@
     "startDate": "20261231",
     "endDate": "20270101",
     "updatedAt": "20261203140322"
-  },
-  {
-    "id": "674023",
-    "type": "festival",
-    "slug": "정미년-해맞이-행사-with-주문진-도깨비-불꽃-축제-674023",
-    "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-    "address": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
-    "areacode": "32",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
-    "lat": 37.8052239456,
-    "lng": 128.9067457491,
-    "tel": "033-640-5130",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "updatedAt": "20261203110331"
   },
   {
     "id": "1147035",
@@ -1318,28 +1670,6 @@
     "startDate": "20270101",
     "endDate": "20270101",
     "updatedAt": "20261120174254"
-  },
-  {
-    "id": "2933428",
-    "type": "festival",
-    "slug": "울산-성남동-눈꽃축제-2933428",
-    "title": "울산 성남동 눈꽃축제",
-    "address": "울산광역시 중구 젊음의거리 15 (성남동) 젊음의거리 일원",
-    "areacode": "7",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image3_1.jpg",
-    "lat": 35.5535380301,
-    "lng": 129.3173082015,
-    "tel": "010-4825-0560",
-    "startDate": "20261224",
-    "endDate": "20261227",
-    "updatedAt": "20261120161246"
   },
   {
     "id": "4144190",
@@ -6997,28 +7327,6 @@
     "updatedAt": "20260922105555"
   },
   {
-    "id": "4114185",
-    "type": "festival",
-    "slug": "2026-광주미식주간-4114185",
-    "title": "2026 광주미식주간",
-    "address": "전남광주통합특별시 동구 문화전당로 38 (광산동)",
-    "areacode": "38",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4114190_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/90/4114190_image3_1.jpg",
-    "lat": 35.1470573042,
-    "lng": 126.920031435,
-    "tel": "062-611-3642",
-    "startDate": "20261002",
-    "endDate": "20261011",
-    "updatedAt": "20260922102853"
-  },
-  {
     "id": "1718491",
     "type": "festival",
     "slug": "설악문화제-1718491",
@@ -7567,28 +7875,6 @@
     "startDate": "20260917",
     "endDate": "20260920",
     "updatedAt": "20260916163206"
-  },
-  {
-    "id": "2767541",
-    "type": "festival",
-    "slug": "2026-대한민국과학축제-with-전북과학축전-2767541",
-    "title": "2026 대한민국과학축제 with 전북과학축전",
-    "address": "전북특별자치도 전주시 완산구 천잠로 303 (효자동2가)",
-    "areacode": "37",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/85/4109985_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/85/4109985_image3_1.jpg",
-    "lat": 35.8138700089,
-    "lng": 127.0942235746,
-    "tel": "063-260-9332",
-    "startDate": "20261016",
-    "endDate": "20261018",
-    "updatedAt": "20260916160200"
   },
   {
     "id": "4110583",
@@ -9087,28 +9373,6 @@
     "updatedAt": "20260902135016"
   },
   {
-    "id": "4096371",
-    "type": "festival",
-    "slug": "트레저헌터-in-진안-4096371",
-    "title": "트레저헌터 in 진안",
-    "address": "전북특별자치도 진안군 진안읍 외사양길 16-19",
-    "areacode": "37",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/08/4096408_image2_1.jpeg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/08/4096408_image3_1.jpeg",
-    "lat": 35.7769952225,
-    "lng": 127.4158812719,
-    "tel": "031-8035-3141",
-    "startDate": "20260829",
-    "endDate": "20260919",
-    "updatedAt": "20260902102815"
-  },
-  {
     "id": "3348418",
     "type": "festival",
     "slug": "새활용-페스티벌-3348418",
@@ -9261,28 +9525,6 @@
     "startDate": "20260904",
     "endDate": "20260913",
     "updatedAt": "20260901105704"
-  },
-  {
-    "id": "4087092",
-    "type": "festival",
-    "slug": "2026-ghost경기-한류-ost-페스티벌-4087092",
-    "title": "2026 GHOST(경기 한류 OST) 페스티벌",
-    "address": "경기도 파주시 문산읍 임진각로 148-40",
-    "areacode": "31",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/98/4087098_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/98/4087098_image3_1.jpg",
-    "lat": 37.8920434573,
-    "lng": 126.7447928585,
-    "tel": "070-7733-0390",
-    "startDate": "20261009",
-    "endDate": "20261011",
-    "updatedAt": "20260901100628"
   },
   {
     "id": "3115326",
@@ -9899,28 +10141,6 @@
     "startDate": "20260820",
     "endDate": "20260823",
     "updatedAt": "20260820150735"
-  },
-  {
-    "id": "3352431",
-    "type": "festival",
-    "slug": "제8회-대전특수영상영화제-3352431",
-    "title": "제8회 대전특수영상영화제",
-    "address": "대전광역시 서구 둔산대로 135 (만년동)",
-    "areacode": "3",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4097369_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/69/4097369_image3_1.jpg",
-    "lat": 36.3666138,
-    "lng": 127.3837588314,
-    "tel": "042-259-8063",
-    "startDate": "20260917",
-    "endDate": "20260919",
-    "updatedAt": "20260819175024"
   },
   {
     "id": "3011445",
@@ -11375,28 +11595,6 @@
     "updatedAt": "20260721102105"
   },
   {
-    "id": "3383748",
-    "type": "festival",
-    "slug": "제4회-다대포-선셋-영화-축제-3383748",
-    "title": "제4회 다대포 선셋 영화 축제",
-    "address": "부산광역시 사하구 몰운대1길 14 (다대동)",
-    "areacode": "6",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/21/4089821_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/21/4089821_image3_1.jpg",
-    "lat": 35.0463798103,
-    "lng": 128.9680077464,
-    "tel": "051-461-4297",
-    "startDate": "20260814",
-    "endDate": "20260816",
-    "updatedAt": "20260721101640"
-  },
-  {
     "id": "580049",
     "type": "festival",
     "slug": "2026년-제26회-밀양공연예술축제-580049",
@@ -11527,28 +11725,6 @@
     "startDate": "20260815",
     "endDate": "20260823",
     "updatedAt": "20260714155649"
-  },
-  {
-    "id": "3495394",
-    "type": "festival",
-    "slug": "독립출판-북페어-전주책쾌-3495394",
-    "title": "독립출판 북페어 전주책쾌",
-    "address": "전북특별자치도 전주시 완산구 전주천동로 118 (전동) 2층",
-    "areacode": "37",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/55/4076355_image2_1.png",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/55/4076355_image3_1.png",
-    "lat": 35.8117335108,
-    "lng": 127.148172882,
-    "tel": "063-230-1859",
-    "startDate": "20260717",
-    "endDate": "20260718",
-    "updatedAt": "20260714154947"
   },
   {
     "id": "2736033",
@@ -14103,28 +14279,6 @@
     "updatedAt": "20260519135752"
   },
   {
-    "id": "4065251",
-    "type": "festival",
-    "slug": "청주시-반려동물-문화행사-4065251",
-    "title": "청주시 반려동물 문화행사",
-    "address": "충청북도 청주시 청원구 내수읍 덕암길 10",
-    "areacode": "33",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/91/4065291_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/91/4065291_image3_1.jpg",
-    "lat": 36.7035003719896,
-    "lng": 127.553357528953,
-    "tel": "033-813-0333",
-    "startDate": "20260530",
-    "endDate": "20260530",
-    "updatedAt": "20260518170403"
-  },
-  {
     "id": "2719122",
     "type": "festival",
     "slug": "2026-부산푸드필름페스타-2719122",
@@ -15445,50 +15599,6 @@
     "updatedAt": "20260420142929"
   },
   {
-    "id": "2523149",
-    "type": "festival",
-    "slug": "k-핸드메이드페어-부산-2026-2523149",
-    "title": "K-핸드메이드페어 부산 2026",
-    "address": "부산광역시 해운대구 APEC로 30 (우동)",
-    "areacode": "6",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4059066_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/66/4059066_image3_1.jpg",
-    "lat": 35.16576593920963,
-    "lng": 129.13494793474206,
-    "tel": "02-761-2512",
-    "startDate": "20260724",
-    "endDate": "20260726",
-    "updatedAt": "20260420111452"
-  },
-  {
-    "id": "2704473",
-    "type": "festival",
-    "slug": "k-일러스트레이션페어-부산-2026-2704473",
-    "title": "K-일러스트레이션페어 부산 2026",
-    "address": "부산광역시 해운대구 APEC로 30 (우동) (우동)",
-    "areacode": "6",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": null,
-    "imageThumb": null,
-    "lat": 35.1657825586672,
-    "lng": 129.135026643506,
-    "tel": "02-761-2512",
-    "startDate": "20260724",
-    "endDate": "20260726",
-    "updatedAt": "20260420105417"
-  },
-  {
     "id": "3114311",
     "type": "festival",
     "slug": "제3회-쉬엄쉬엄-한강-3종-축제-3114311",
@@ -16215,28 +16325,6 @@
     "updatedAt": "20260402190051"
   },
   {
-    "id": "3113790",
-    "type": "festival",
-    "slug": "함안군민의-날-3113790",
-    "title": "함안군민의 날",
-    "address": "경상남도 함안군 가야읍 함안대로 619-1 함안 함주공원 일원",
-    "areacode": "36",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/76/4055176_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/76/4055176_image3_1.jpg",
-    "lat": 35.28300498413343,
-    "lng": 128.4013795238669,
-    "tel": "055-585-9400",
-    "startDate": "20260501",
-    "endDate": "20260503",
-    "updatedAt": "20260402174709"
-  },
-  {
     "id": "2536122",
     "type": "festival",
     "slug": "강서-낙동강30리-벚꽃축제-2536122",
@@ -16301,28 +16389,6 @@
     "startDate": "20260401",
     "endDate": "20260405",
     "updatedAt": "20260401181405"
-  },
-  {
-    "id": "4054465",
-    "type": "festival",
-    "slug": "노들-미리봄-페스티벌-4054465",
-    "title": "노들 미리봄 페스티벌",
-    "address": "서울특별시 용산구 양녕로 445 (이촌동) 양녕로 445,446 노들섬 잔디마당",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/64/4054464_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/64/4054464_image3_1.jpg",
-    "lat": 37.5176638307111,
-    "lng": 126.958036465507,
-    "tel": "02-550-2518",
-    "startDate": "20260403",
-    "endDate": "20260403",
-    "updatedAt": "20260331172944"
   },
   {
     "id": "141736",
@@ -16875,50 +16941,6 @@
     "updatedAt": "20260317101259"
   },
   {
-    "id": "2545174",
-    "type": "festival",
-    "slug": "2026젊은안무자창작공연-2545174",
-    "title": "2026젊은안무자창작공연",
-    "address": "서울특별시 종로구 대학로10길 17 동숭동복합건물",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": null,
-    "imageThumb": null,
-    "lat": 37.5820954730452,
-    "lng": 127.003179704707,
-    "tel": "02-744-8066",
-    "startDate": "20260503",
-    "endDate": "20260510",
-    "updatedAt": "20260313135816"
-  },
-  {
-    "id": "3512510",
-    "type": "festival",
-    "slug": "경기도-문화사계-봄-경기-상상해-봄-페스타-3512510",
-    "title": "경기도 문화사계 \"봄\" 경기 상상해 봄 페스타",
-    "address": "경기도 수원시 권선구 서둔로 166 (서둔동)",
-    "areacode": "31",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4039669_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/69/4039669_image3_1.jpg",
-    "lat": 37.2667762711767,
-    "lng": 126.985018218555,
-    "tel": "031-956-8318",
-    "startDate": "20260328",
-    "endDate": "20260329",
-    "updatedAt": "20260313105019"
-  },
-  {
     "id": "3483210",
     "type": "festival",
     "slug": "2026-군산-은파벚꽃야시장-3483210",
@@ -16939,28 +16961,6 @@
     "startDate": "20260328",
     "endDate": "20260412",
     "updatedAt": "20260312091931"
-  },
-  {
-    "id": "4039258",
-    "type": "festival",
-    "slug": "제20회-한국후계농업경영인-전국대회-4039258",
-    "title": "제20회 한국후계농업경영인 전국대회",
-    "address": "제주특별자치도 제주시 애월읍 봉성리 산59-8 새별오름",
-    "areacode": "39",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/57/4039257_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/57/4039257_image3_1.jpg",
-    "lat": 33.366391,
-    "lng": 126.356655,
-    "tel": "070-4814-0634",
-    "startDate": "20260331",
-    "endDate": "20260402",
-    "updatedAt": "20260311100340"
   },
   {
     "id": "921281",
@@ -17335,6 +17335,29 @@
     "startDate": "20260109",
     "endDate": "20260125",
     "updatedAt": "20251226095533"
+  },
+  {
+    "id": "2933428",
+    "type": "festival",
+    "slug": "울산-성남동-눈꽃축제-2933428",
+    "title": "울산 성남동 눈꽃축제",
+    "address": "울산광역시 중구 젊음의거리 15 (성남동) 젊음의거리 일원",
+    "areacode": "7",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image3_1.jpg",
+    "lat": 35.5535380301,
+    "lng": 129.3173082015,
+    "tel": "010-4825-0560",
+    "startDate": "20261224",
+    "endDate": "20261227",
+    "updatedAt": "20261120161246",
+    "ended": true
   },
   {
     "id": "2930662",
