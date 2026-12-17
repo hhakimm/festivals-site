@@ -1,5 +1,50 @@
 [
   {
+    "id": "1825520",
+    "type": "festival",
+    "slug": "2026-경기인형극제-in-수원-1825520",
+    "title": "2026 경기인형극제 in 수원",
+    "address": "경기도 수원시 권선구 서둔로 166 (서둔동)",
+    "areacode": "31",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4076547_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/47/4076547_image3_1.jpg",
+    "lat": 37.2665289945,
+    "lng": 126.9811749103,
+    "tel": "070-4681-0675",
+    "startDate": "20260716",
+    "endDate": "20260722",
+    "updatedAt": "20261217210420",
+    "barrierFree": true
+  },
+  {
+    "id": "140682",
+    "type": "festival",
+    "slug": "서천-마량진항-해넘이-해돋이-행사-140682",
+    "title": "서천 마량진항 해넘이 해돋이 행사",
+    "address": "충청남도 서천군 서면 서인로 58",
+    "areacode": "34",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image3_1.jpg",
+    "lat": 36.129747659,
+    "lng": 126.5036863958,
+    "tel": "041-952-9123",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261217101541"
+  },
+  {
     "id": "4275371",
     "type": "festival",
     "slug": "k-mask-on-시크릿-랑데뷰-in-전주-4275371",
@@ -130,28 +175,6 @@
     "startDate": "20261218",
     "endDate": "20261231",
     "updatedAt": "20261214174504"
-  },
-  {
-    "id": "2702333",
-    "type": "festival",
-    "slug": "카운트다운-부산-2702333",
-    "title": "카운트다운 부산",
-    "address": "부산광역시 수영구 광안해변로 219 (광안동) 광안리해수욕장 일원",
-    "areacode": "6",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image3_1.png",
-    "lat": 35.1537727886,
-    "lng": 129.1185199367,
-    "tel": "051-987-1924",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "updatedAt": "20261214162702"
   },
   {
     "id": "2989642",
@@ -1098,28 +1121,6 @@
     "startDate": "20261106",
     "endDate": "20261108",
     "updatedAt": "20261203161908"
-  },
-  {
-    "id": "140682",
-    "type": "festival",
-    "slug": "서천-마량진항-해넘이-해돋이-행사-140682",
-    "title": "서천 마량진항 해넘이 해돋이 행사",
-    "address": "충청남도 서천군 서면 서인로 58",
-    "areacode": "34",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image3_1.jpg",
-    "lat": 36.129747659,
-    "lng": 126.5036863958,
-    "tel": "041-952-9123",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "updatedAt": "20261203140322"
   },
   {
     "id": "1147035",
@@ -2682,29 +2683,6 @@
     "startDate": "20261104",
     "endDate": "20261108",
     "updatedAt": "20261111084803"
-  },
-  {
-    "id": "1825520",
-    "type": "festival",
-    "slug": "2026-경기인형극제-in-수원-1825520",
-    "title": "2026 경기인형극제 in 수원",
-    "address": "경기도 수원시 권선구 서둔로 166 (서둔동)",
-    "areacode": "31",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4076547_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/47/4076547_image3_1.jpg",
-    "lat": 37.2665289945,
-    "lng": 126.9811749103,
-    "tel": "070-4681-0675",
-    "startDate": "20260716",
-    "endDate": "20260722",
-    "updatedAt": "20261111084802",
-    "barrierFree": true
   },
   {
     "id": "3348362",
@@ -17313,6 +17291,29 @@
     "startDate": "20260401",
     "endDate": "20260404",
     "updatedAt": "20260121111821"
+  },
+  {
+    "id": "2702333",
+    "type": "festival",
+    "slug": "카운트다운-부산-2702333",
+    "title": "카운트다운 부산",
+    "address": "부산광역시 수영구 광안해변로 219 (광안동) 광안리해수욕장 일원",
+    "areacode": "6",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image3_1.png",
+    "lat": 35.1537727886,
+    "lng": 129.1185199367,
+    "tel": "051-987-1924",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261214162702",
+    "ended": true
   },
   {
     "id": "4181749",
