@@ -1,5 +1,28 @@
 [
   {
+    "id": "511801",
+    "type": "festival",
+    "slug": "고창청보리밭-축제-511801",
+    "title": "고창청보리밭 축제",
+    "address": "전북특별자치도 고창군 공음면 학원농장길 150 고창군 공음면 학원농장 일원",
+    "areacode": "37",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/04/4072004_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/04/4072004_image3_1.jpg",
+    "lat": 35.3753770717,
+    "lng": 126.5432800594,
+    "tel": "063-562-9897",
+    "startDate": "20260418",
+    "endDate": "20260510",
+    "updatedAt": "20261220013004",
+    "barrierFree": true
+  },
+  {
     "id": "1825520",
     "type": "festival",
     "slug": "2026-경기인형극제-in-수원-1825520",
@@ -13529,28 +13552,6 @@
     "startDate": "20260612",
     "endDate": "20260614",
     "updatedAt": "20260610083438"
-  },
-  {
-    "id": "511801",
-    "type": "festival",
-    "slug": "고창청보리밭-축제-511801",
-    "title": "고창청보리밭 축제",
-    "address": "전북특별자치도 고창군 공음면 학원농장길 150 고창군 공음면 학원농장 일원",
-    "areacode": "37",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/04/4072004_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/04/4072004_image3_1.jpg",
-    "lat": 35.3753770717,
-    "lng": 126.5432800594,
-    "tel": "063-562-9897",
-    "startDate": "20260418",
-    "endDate": "20260510",
-    "updatedAt": "20260608175155"
   },
   {
     "id": "3501428",
