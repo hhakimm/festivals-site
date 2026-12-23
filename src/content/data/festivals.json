@@ -1,5 +1,71 @@
 [
   {
+    "id": "4001518",
+    "type": "festival",
+    "slug": "무안겨울숭어축제-4001518",
+    "title": "무안겨울숭어축제",
+    "address": "전남광주통합특별시 무안군 해제면 해제중앙로 13 해제면 양간다리 수산시장 일원",
+    "areacode": "38",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image3_1.jpg",
+    "lat": 35.1125544157,
+    "lng": 126.2949236708,
+    "tel": "061-450-5473",
+    "startDate": "20270123",
+    "endDate": "20270124",
+    "updatedAt": "20261222135449"
+  },
+  {
+    "id": "4179229",
+    "type": "festival",
+    "slug": "거제-k-푸드로드-92데이-삶겹로드-4179229",
+    "title": "거제 K-푸드로드 92데이 - 삶겹로드",
+    "address": "경상남도 거제시 옥포로6길 16 (옥포동) 옥포 삼겹살 거리",
+    "areacode": "36",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image3_1.jpg",
+    "lat": 34.8907759762,
+    "lng": 128.6953285292,
+    "tel": "0507-1312-9577",
+    "startDate": "20261223",
+    "endDate": "20261228",
+    "updatedAt": "20261222100330"
+  },
+  {
+    "id": "2640223",
+    "type": "festival",
+    "slug": "거제-크리스마스의-기적메러디스-빅토리호-입항식-행사-2640223",
+    "title": "「거제, 크리스마스의 기적」메러디스 빅토리호 입항식 행사",
+    "address": "경상남도 거제시 장승포동 685-3 흥남철수기념공원&장승포항 수변공원",
+    "areacode": "36",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/25/4288625_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/25/4288625_image3_1.jpg",
+    "lat": 34.8669656918,
+    "lng": 128.7259099212,
+    "tel": "055-639-8193",
+    "startDate": "20261225",
+    "endDate": "20261225",
+    "updatedAt": "20261222094027"
+  },
+  {
     "id": "3075387",
     "type": "festival",
     "slug": "영양꽁꽁겨울축제-3075387",
@@ -1540,28 +1606,6 @@
     "startDate": "20270120",
     "endDate": "20270124",
     "updatedAt": "20261130141208"
-  },
-  {
-    "id": "4179229",
-    "type": "festival",
-    "slug": "거제-k-푸드로드-92데이-4179229",
-    "title": "거제 K-푸드로드 92데이",
-    "address": "경상남도 거제시 옥포로6길 16 (옥포동) 옥포 삼겹살 거리",
-    "areacode": "36",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image3_1.png",
-    "lat": 34.8907759762,
-    "lng": 128.6953285292,
-    "tel": "0507-1312-9577",
-    "startDate": "20261127",
-    "endDate": "20261129",
-    "updatedAt": "20261127135536"
   },
   {
     "id": "3301415",
@@ -12740,28 +12784,6 @@
     "updatedAt": "20260630184428"
   },
   {
-    "id": "4001518",
-    "type": "festival",
-    "slug": "무안-겨울-숭어축제-4001518",
-    "title": "무안 겨울 숭어축제",
-    "address": "전남광주통합특별시 무안군 해제면 해제중앙로 13 해제면 양간다리 수산시장",
-    "areacode": "38",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/00/4001500_image2_1.png",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/00/4001500_image3_1.png",
-    "lat": 35.1125544157418,
-    "lng": 126.294923670789,
-    "tel": "061-450-5472",
-    "startDate": "20260124",
-    "endDate": "20260125",
-    "updatedAt": "20260630184428"
-  },
-  {
     "id": "999659",
     "type": "festival",
     "slug": "2026-청산도슬로걷기-축제-999659",
@@ -17162,28 +17184,6 @@
     "updatedAt": "20260227095027"
   },
   {
-    "id": "3482014",
-    "type": "festival",
-    "slug": "제천빨간오뎅축제-3482014",
-    "title": "제천빨간오뎅축제",
-    "address": "충청북도 제천시 의림대로 1-1 (영천동) 제천역 앞 광장",
-    "areacode": "33",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/03/3482003_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/03/3482003_image3_1.jpg",
-    "lat": 37.12848677392903,
-    "lng": 128.2047124784711,
-    "tel": "043-641-5033",
-    "startDate": "20260228",
-    "endDate": "20260302",
-    "updatedAt": "20260213171408"
-  },
-  {
     "id": "391883",
     "type": "festival",
     "slug": "대관령눈꽃축제-391883",
@@ -17336,6 +17336,29 @@
     "startDate": "20260401",
     "endDate": "20260404",
     "updatedAt": "20260121111821"
+  },
+  {
+    "id": "3482014",
+    "type": "festival",
+    "slug": "제천빨간오뎅축제-3482014",
+    "title": "제천빨간오뎅축제",
+    "address": "충청북도 제천시 의림대로 1-1 (영천동) 제천역 앞 광장",
+    "areacode": "33",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/03/3482003_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/03/3482003_image3_1.jpg",
+    "lat": 37.12848677392903,
+    "lng": 128.2047124784711,
+    "tel": "043-641-5033",
+    "startDate": "20260228",
+    "endDate": "20260302",
+    "updatedAt": "20260213171408",
+    "ended": true
   },
   {
     "id": "3049823",
