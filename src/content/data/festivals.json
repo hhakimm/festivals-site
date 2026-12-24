@@ -1,5 +1,115 @@
 [
   {
+    "id": "3444186",
+    "type": "festival",
+    "slug": "스마일-완도-희망-해맞이-행사-3444186",
+    "title": "스마일 완도 희망 해맞이 행사",
+    "address": "전남광주통합특별시 완도군 신지면 명사십리길 85-207 완토리니",
+    "areacode": "38",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image2_1.jpeg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image3_1.jpeg",
+    "lat": 34.3279370883,
+    "lng": 126.8154014375,
+    "tel": "061-550-5433",
+    "startDate": "20270101",
+    "endDate": "20270101",
+    "updatedAt": "20261223175658"
+  },
+  {
+    "id": "674004",
+    "type": "festival",
+    "slug": "광진구-아차산-새해맞이-축제-674004",
+    "title": "광진구 아차산 새해맞이 축제",
+    "address": "서울특별시 광진구 워커힐로 127 (광장동) 아차산 어울림 광장",
+    "areacode": "1",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image3_1.jpg",
+    "lat": 37.5518970832,
+    "lng": 127.1012457289,
+    "tel": "02-450-7596",
+    "startDate": "20270101",
+    "endDate": "20270101",
+    "updatedAt": "20261223143904"
+  },
+  {
+    "id": "1769697",
+    "type": "festival",
+    "slug": "홍천강-꽁꽁축제-1769697",
+    "title": "홍천강 꽁꽁축제",
+    "address": "강원특별자치도 홍천군 홍천읍 갈마곡리 신장대리 85 홍천강변일원",
+    "areacode": "32",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/55/4289155_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/55/4289155_image3_1.jpg",
+    "lat": 37.688135,
+    "lng": 127.886729,
+    "tel": "033-439-5800",
+    "startDate": "20270108",
+    "endDate": "20270124",
+    "updatedAt": "20261223141535"
+  },
+  {
+    "id": "391883",
+    "type": "festival",
+    "slug": "대관령눈꽃축제-391883",
+    "title": "대관령눈꽃축제",
+    "address": "강원특별자치도 평창군 대관령로 135-9 (대관령면) 대관령면 송천일원",
+    "areacode": "32",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/74/4289074_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/74/4289074_image3_1.jpg",
+    "lat": 37.6725471802,
+    "lng": 128.7110223691,
+    "tel": "033-335-3995",
+    "startDate": "20270129",
+    "endDate": "20270209",
+    "updatedAt": "20261223095427"
+  },
+  {
+    "id": "2667017",
+    "type": "festival",
+    "slug": "고령-대가야축제-2667017",
+    "title": "고령 대가야축제",
+    "address": "경상북도 고령군 대가야로 1216 대가야역사테마관광지 대가야역사테마관광지",
+    "areacode": "35",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image3_1.jpg",
+    "lat": 35.7212108501,
+    "lng": 128.2599377375,
+    "tel": "054-955-0808",
+    "startDate": "20270423",
+    "endDate": "20270425",
+    "updatedAt": "20261223094105"
+  },
+  {
     "id": "4001518",
     "type": "festival",
     "slug": "무안겨울숭어축제-4001518",
@@ -814,28 +924,6 @@
     "startDate": "20260717",
     "endDate": "20260718",
     "updatedAt": "20261210130850"
-  },
-  {
-    "id": "674004",
-    "type": "festival",
-    "slug": "광진구-아차산-새해맞이-축제-674004",
-    "title": "광진구 아차산 새해맞이 축제",
-    "address": "서울특별시 광진구 워커힐로 127 (광장동) 아차산 어울림 광장",
-    "areacode": "1",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image3_1.jpg",
-    "lat": 37.5518970832,
-    "lng": 127.1012457289,
-    "tel": "02-450-7596",
-    "startDate": "20270101",
-    "endDate": "20270101",
-    "updatedAt": "20261210110140"
   },
   {
     "id": "4054465",
@@ -15974,28 +16062,6 @@
     "updatedAt": "20260414143032"
   },
   {
-    "id": "2667017",
-    "type": "festival",
-    "slug": "고령-대가야축제-2667017",
-    "title": "고령 대가야축제",
-    "address": "경상북도 고령군 대가야로 1216 대가야역사테마관광지 대가야역사테마관광지",
-    "areacode": "35",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image3_1.jpg",
-    "lat": 35.72121085013459,
-    "lng": 128.25993773752617,
-    "tel": "054-955-0808",
-    "startDate": "20260327",
-    "endDate": "20260329",
-    "updatedAt": "20260414140826"
-  },
-  {
     "id": "1592837",
     "type": "festival",
     "slug": "트로트축제x봄꽃축제-1592837",
@@ -17184,28 +17250,6 @@
     "updatedAt": "20260227095027"
   },
   {
-    "id": "391883",
-    "type": "festival",
-    "slug": "대관령눈꽃축제-391883",
-    "title": "대관령눈꽃축제",
-    "address": "강원특별자치도 평창군 대관령로 135-9 (대관령면) 대관령면 송천일원",
-    "areacode": "32",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/89/3588789_image2_1.JPG",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/89/3588789_image3_1.JPG",
-    "lat": 37.6725471801648,
-    "lng": 128.711022369115,
-    "tel": "033-335-3995",
-    "startDate": "20260213",
-    "endDate": "20260222",
-    "updatedAt": "20260212130346"
-  },
-  {
     "id": "506473",
     "type": "festival",
     "slug": "춘향제-506473",
@@ -17450,29 +17494,6 @@
     "startDate": "20260117",
     "endDate": "20260215",
     "updatedAt": "20260211081009",
-    "ended": true
-  },
-  {
-    "id": "1769697",
-    "type": "festival",
-    "slug": "홍천강-꽁꽁축제-1769697",
-    "title": "홍천강 꽁꽁축제",
-    "address": "강원특별자치도 홍천군 홍천읍 갈마곡리 신장대리 85 홍천강변일원",
-    "areacode": "32",
-    "category": {
-      "cat1": "A02",
-      "cat2": "A0207",
-      "cat3": "A02070200"
-    },
-    "theme": "",
-    "image": "http://tong.visitkorea.or.kr/cms/resource/12/3580712_image2_1.JPG",
-    "imageThumb": "http://tong.visitkorea.or.kr/cms/resource/12/3580712_image3_1.JPG",
-    "lat": 37.6881873125,
-    "lng": 127.8867488167,
-    "tel": "033-439-5800",
-    "startDate": "20260109",
-    "endDate": "20260125",
-    "updatedAt": "20251226095533",
     "ended": true
   },
   {
