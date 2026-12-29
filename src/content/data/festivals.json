@@ -1,5 +1,27 @@
 [
   {
+    "id": "650690",
+    "type": "festival",
+    "slug": "영동곶감축제-650690",
+    "title": "영동곶감축제",
+    "address": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
+    "areacode": "33",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image3_1.JPG",
+    "lat": 36.1737921533,
+    "lng": 127.7754693922,
+    "tel": "043-745-8922",
+    "startDate": "20270122",
+    "endDate": "20270124",
+    "updatedAt": "20261228105839"
+  },
+  {
     "id": "2702333",
     "type": "festival",
     "slug": "카운트다운-부산-2702333",
@@ -42,28 +64,6 @@
     "startDate": "20270101",
     "endDate": "20270101",
     "updatedAt": "20261224144454"
-  },
-  {
-    "id": "650690",
-    "type": "festival",
-    "slug": "영동곶감축제-650690",
-    "title": "영동곶감축제",
-    "address": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
-    "areacode": "33",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image3_1.JPG",
-    "lat": 36.1737921533,
-    "lng": 127.7754693922,
-    "tel": "043-745-8922",
-    "startDate": "20270122",
-    "endDate": "20270124",
-    "updatedAt": "20261224142516"
   },
   {
     "id": "1506389",
@@ -573,28 +573,6 @@
     "updatedAt": "20261211113829"
   },
   {
-    "id": "2642299",
-    "type": "festival",
-    "slug": "전주제야축제-2642299",
-    "title": "전주제야축제",
-    "address": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동) 전주시청 앞 노송광장",
-    "areacode": "37",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image3_1.jpg",
-    "lat": 35.8240945439,
-    "lng": 127.1480436894,
-    "tel": "063-281-2682",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "updatedAt": "20261211112055"
-  },
-  {
     "id": "4108250",
     "type": "festival",
     "slug": "2026-원주-독서대전-거리에서-만난-책-4108250",
@@ -1055,28 +1033,6 @@
     "startDate": "20260917",
     "endDate": "20260919",
     "updatedAt": "20261210095751"
-  },
-  {
-    "id": "674023",
-    "type": "festival",
-    "slug": "정미년-해맞이-행사-with-주문진-도깨비-불꽃-축제-674023",
-    "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-    "address": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
-    "areacode": "32",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
-    "lat": 37.8052239456,
-    "lng": 128.9067457491,
-    "tel": "033-640-5130",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "updatedAt": "20261210093052"
   },
   {
     "id": "1139979",
@@ -10319,28 +10275,6 @@
     "updatedAt": "20260825150923"
   },
   {
-    "id": "2614762",
-    "type": "festival",
-    "slug": "거제맥주축제-2614762",
-    "title": "거제맥주축제",
-    "address": "경상남도 거제시 장승로 138 (장승포동)",
-    "areacode": "36",
-    "category": {
-      "cat1": "",
-      "cat2": "",
-      "cat3": ""
-    },
-    "theme": "",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image2_1.jpg",
-    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image3_1.jpg",
-    "lat": 34.8663308815,
-    "lng": 128.7245993248,
-    "tel": "055-639-8193",
-    "startDate": "20260911",
-    "endDate": "20260912",
-    "updatedAt": "20260825103422"
-  },
-  {
     "id": "706180",
     "type": "festival",
     "slug": "서울거리예술축제-706180",
@@ -17401,6 +17335,75 @@
     "startDate": "20260401",
     "endDate": "20260404",
     "updatedAt": "20260121111821"
+  },
+  {
+    "id": "2642299",
+    "type": "festival",
+    "slug": "전주제야축제-2642299",
+    "title": "전주제야축제",
+    "address": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동) 전주시청 앞 노송광장",
+    "areacode": "37",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image3_1.jpg",
+    "lat": 35.8240945439,
+    "lng": 127.1480436894,
+    "tel": "063-281-2682",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261211112055",
+    "ended": true
+  },
+  {
+    "id": "674023",
+    "type": "festival",
+    "slug": "정미년-해맞이-행사-with-주문진-도깨비-불꽃-축제-674023",
+    "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+    "address": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
+    "areacode": "32",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
+    "lat": 37.8052239456,
+    "lng": 128.9067457491,
+    "tel": "033-640-5130",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "updatedAt": "20261210093052",
+    "ended": true
+  },
+  {
+    "id": "2614762",
+    "type": "festival",
+    "slug": "거제맥주축제-2614762",
+    "title": "거제맥주축제",
+    "address": "경상남도 거제시 장승로 138 (장승포동)",
+    "areacode": "36",
+    "category": {
+      "cat1": "",
+      "cat2": "",
+      "cat3": ""
+    },
+    "theme": "",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image2_1.jpg",
+    "imageThumb": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image3_1.jpg",
+    "lat": 34.8663308815,
+    "lng": 128.7245993248,
+    "tel": "055-639-8193",
+    "startDate": "20260911",
+    "endDate": "20260912",
+    "updatedAt": "20260825103422",
+    "ended": true
   },
   {
     "id": "3075387",
